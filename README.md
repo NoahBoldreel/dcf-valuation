@@ -27,16 +27,14 @@ Developed and maintained by **Noah Boldreel**.
 
 ## Formula Reference  
 
-$begin:math:display$
-EV = \\sum_{t=1}^{T} \\frac{FCF_t}{(1 + WACC)^t} + \\frac{FCF_{T+1}}{(WACC - g)(1 + WACC)^T}
-$end:math:display$
+**Formula:**  
+EV = Σ[FCF_t / (1 + WACC)^t] + [FCF_{T+1} / ((WACC - g)(1 + WACC)^T)]  
 
-Where:  
-- $begin:math:text$FCF_t$end:math:text$: Free Cash Flow in year *t*  
-- $begin:math:text$WACC$end:math:text$: Weighted Average Cost of Capital  
-- $begin:math:text$g$end:math:text$: Terminal growth rate (must be less than WACC)  
-- $begin:math:text$EV$end:math:text$: Enterprise Value  
-
+**Where:**  
+- `FCF_t`: Free Cash Flow in year *t*  
+- `WACC`: Weighted Average Cost of Capital  
+- `g`: Terminal growth rate (must be less than WACC)  
+- `EV`: Enterprise Value  
 ---
 
 ## How to Run  
@@ -73,7 +71,7 @@ Value per share     : 11.69
 **Noah Boldreel**
 BSc Economics & Business Administration, Aarhus BSS, Aarhus University  
 
-Student at Aarhus University with a strong interest in corporate finance, financial analysis**, and consulting.  
+Student at Aarhus University with a strong interest in corporate finance, financial analysis, and consulting.  
 Projects on my GitHub represent my learning process, building financial models primarily with Python.  
 I aim to make analytical models that have real world use cases.
 
